@@ -4,47 +4,251 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Terms of Service - MyAnimes</title>
+    <title>Terms of Service — MyAnimes</title>
+    <link rel="icon" type="image/png" href="MA_logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
     <style>
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            line-height: 1.6;
-            max-width: 800px;
-            margin: 40px auto;
-            padding: 0 20px;
-            color: #333;
+        :root {
+            --bg: #141416;
+            --surface: #1C1C20;
+            --border: rgba(255, 248, 248, 0.09);
+            --text-primary: #FFF8F8;
+            --text-secondary: #C5BFC3;
+            --text-muted: #847E83;
+            --crimson: #991431;
+            --accent-ink: #FF6B8A;
+            --accent-surface: rgba(153, 20, 49, 0.16);
+            --accent-border: rgba(255, 107, 138, 0.35);
         }
 
-        h1 {
-            border-bottom: 1px solid #ccc;
-            padding-bottom: 10px;
-            color: #111;
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg);
+            color: var(--text-primary);
+            line-height: 1.65;
+            padding: 32px 18px 56px;
+        }
+
+        .page {
+            max-width: 820px;
+            margin: 0 auto;
+        }
+
+        .topbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 9px 14px;
+            border-radius: 12px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            color: var(--text-primary);
+            text-decoration: none;
+            font-size: 0.88rem;
+            font-weight: 700;
+        }
+
+        .back-link:hover {
+            border-color: var(--accent-border);
+            background: var(--accent-surface);
+        }
+
+        .brand-mini {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 800;
+            font-size: 0.95rem;
+        }
+
+        .brand-mini img {
+            width: 32px;
+            height: 32px;
+            border-radius: 9px;
+            border: 1px solid var(--accent-border);
+        }
+
+        .hero {
+            background: var(--crimson);
+            border-radius: 22px;
+            padding: 28px 26px;
+            margin-bottom: 24px;
+        }
+
+        .hero .pill {
+            display: inline-block;
+            padding: 3px 10px;
+            border-radius: 999px;
+            background: rgba(255, 248, 248, 0.18);
+            color: var(--text-primary);
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .hero h1 {
+            font-size: 1.9rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            margin-bottom: 6px;
+        }
+
+        .hero p {
+            font-size: 0.92rem;
+            color: rgba(255, 248, 248, 0.88);
+        }
+
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 22px 24px;
+            margin-bottom: 16px;
         }
 
         h2 {
-            color: #222;
-            margin-top: 30px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.1rem;
+            font-weight: 800;
+            color: var(--text-primary);
+            margin-bottom: 12px;
+        }
+
+        h2::before {
+            content: '';
+            display: inline-block;
+            width: 4px;
+            height: 18px;
+            border-radius: 2px;
+            background: var(--crimson);
+            flex-shrink: 0;
+        }
+
+        p, li {
+            font-size: 0.94rem;
+            color: var(--text-secondary);
+        }
+
+        p {
+            margin-bottom: 10px;
+        }
+
+        p:last-child {
+            margin-bottom: 0;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin-top: 6px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        strong {
+            color: var(--text-primary);
+        }
+
+        a {
+            color: var(--accent-ink);
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 28px;
+            font-size: 0.82rem;
+            color: var(--text-muted);
         }
     </style>
 </head>
 
 <body>
-    <h1>Terms of Service for MyAnimes</h1>
-    <p>Last updated: July 5, 2026</p>
+    <div class="page">
+        <div class="topbar">
+            <a href="index.html" class="back-link">&larr; Back to Home</a>
+            <div class="brand-mini">
+                <img src="MA_logo.png" alt="MyAnimes">
+                <span>MyAnimes</span>
+            </div>
+        </div>
 
-    <h2>1. Acceptance of Terms</h2>
-    <p>By downloading or using MyAnimes, you agree to comply with and be bound by these Terms of Service.</p>
+        <div class="hero">
+            <span class="pill">Last Updated: December 13, 2026 · v1.6.34</span>
+            <h1>Terms of Service</h1>
+            <p>Please read these terms carefully before using the MyAnimes application and its optional sync services.</p>
+        </div>
 
-    <h2>2. Google Drive Sync Service</h2>
-    <p>The backup service uses your own Google Drive storage space. We are not responsible for any data loss resulting
-        from Google Drive service interruptions or user deletion of files.</p>
+        <div class="card">
+            <h2>1. Acceptance of Terms</h2>
+            <p>
+                By downloading or using MyAnimes, you agree to comply with and be bound by these Terms of Service and our <a href="privacy.html">Privacy Policy</a>.
+            </p>
+        </div>
 
-    <h2>3. Intellectual Property</h2>
-    <p>All brand graphics, logos, and UI code are owned by the MyAnimes team.</p>
+        <div class="card">
+            <h2>2. Unofficial Client &amp; Third-Party Content</h2>
+            <p>
+                MyAnimes is an independent, unofficial tracking companion and is <strong>not affiliated with, sponsored by, or endorsed by</strong> MyAnimeList, AniList, Google, TMDB, trace.moe, AnimeThemes, Anime News Network, or any anime studio or streaming service.
+            </p>
+            <p>
+                All anime titles, posters, Clearlogos, synopses, and external streaming links belong to their respective copyright holders.
+            </p>
+        </div>
 
-    <h2>4. Changes to Terms</h2>
-    <p>We reserve the right to modify these terms at any time. Your continued use of the app constitutes acceptance of
-        any changes.</p>
+        <div class="card">
+            <h2>3. Sync Services (Google Drive, MyAnimeList &amp; AniList)</h2>
+            <ul>
+                <li><strong>Google Drive Backup:</strong> Uses your own Google Drive storage space. We are not responsible for data loss caused by Google Drive outages or user deletion of backup files.</li>
+                <li><strong>MyAnimeList &amp; AniList Two-Way Sync:</strong> Syncing and list merging depend on third-party APIs and their rate limits. You are responsible for reviewing merge previews before confirming updates to your remote lists.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>4. Intellectual Property &amp; Personal Exports</h2>
+            <p>
+                All MyAnimes brand graphics, logos, and application code are owned by the MyAnimes team. Images exported through Banner Studio, Anime Wrapped, and Layered List tools are intended for personal, non-commercial sharing.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>5. Disclaimer &amp; Limitation of Liability</h2>
+            <p>
+                MyAnimes is provided on an <strong>"as is"</strong> and <strong>"as available"</strong> basis without warranties of any kind. To the maximum extent permitted by law, the MyAnimes team shall not be liable for any indirect or incidental damages arising from your use of the app or third-party integrations.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>6. Changes to Terms</h2>
+            <p>
+                We may update these Terms of Service as new features are added. Continued use of MyAnimes after updates constitutes acceptance of the revised terms. For questions, contact <a href="mailto:muh2003erf@gmail.com">muh2003erf@gmail.com</a>.
+            </p>
+        </div>
+
+        <div class="footer">
+            &copy; 2026 MyAnimes Team &middot; <a href="privacy.html">Privacy Policy</a>
+        </div>
+    </div>
 </body>
 
 </html>
